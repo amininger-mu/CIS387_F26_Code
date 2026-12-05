@@ -50,7 +50,7 @@ public class EdgeWeightedGraph {
         var edgeList = new ArrayList<Edge>();
         for (int v : vertices()) {
             for (Edge e : adjList.get(v)) {
-                if (v == e.v1() && v < e.v2()) { // only add each edge once
+                if (v == e.v1()) { // only add each edge once
                     edgeList.add(e);
                 }
             }
